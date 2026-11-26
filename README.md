@@ -29,13 +29,13 @@ I work with a high degree of autonomy in remote environments and make full use o
 
 I've taken projects through the whole lifecycle as a solo developer — from ERD and system architecture to a Spring Boot + React platform running in Docker on AWS.
 
-Outside of code: I learn languages and travel by motorcycle. 🏍️
+Outside of code: I learn languages and travel by motorcycle. 
 
 ---
 
 ## Experience
 
-### ⚖️ Web & mobile platform for a law firm
+### Web & mobile platform for a law firm
 **Full-stack Developer** · Client project (confidential) · *Jul 2026 – Nov 2026*
 - Full lifecycle, from design to deployment, as the only developer.
 - System architecture and database modeling (ERD).
@@ -45,7 +45,7 @@ Outside of code: I learn languages and travel by motorcycle. 🏍️
 
 `Spring Boot` `React` `JWT + 2FA` `Docker` `AWS EC2` `AWS S3`
 
-### 👁️ Computer vision for people-flow analysis
+### Computer vision for people-flow analysis
 **Full-stack Developer** · Centro de Desarrollo de Software, UTEZ (internship) · *Apr 2025 – Aug 2025*
 - Python computer-vision solution to analyze how people move through physical spaces.
 - Real-time detection and trajectory tracking with **OpenCV, YOLOv10 and ByteTrack**.
@@ -65,7 +65,6 @@ Outside of code: I learn languages and travel by motorcycle. 🏍️
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
 **Backend**
 
